@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/about' },
 }
 
+const ONE_PAGER = 'https://drive.google.com/file/d/1RMcKkrtofs9svrR5cX5f_Hx7SpGpLboY/view?usp=sharing'
 const BIO = 'https://www.brandonmweaver.com/Brandon_M_Weaver_Executive_Bio.pdf'
 
 const education = [
@@ -58,6 +59,7 @@ export default function About() {
               </div>
               <div className="links" style={{ marginTop: '2rem' }}>
                 <a className="link" href={BIO} target="_blank" rel="noopener">Executive Bio</a>
+                <a className="link" href={ONE_PAGER} target="_blank" rel="noopener">Aperture 1-Pager</a>
                 <a className="link" href={site.personal} target="_blank" rel="noopener">Learn More About Brandon</a>
               </div>
             </div>
@@ -98,7 +100,7 @@ export default function About() {
                 Today I’m Founder &amp; CEO of <strong>AllHotels</strong>, an online hotel booking platform that brings
                 hotels from around the world into one place: all the hotels, none of the hassle. It draws on everything
                 I learned in hotel distribution, property operations and luxury travel. Aperture remains my advisory
-                practice and the home of my writing.
+                practice and the home of my thought leadership.
               </p>
               <blockquote className="pov__quote">
                 Success moves at the speed of connectivity. In a world increasingly mediated by algorithms, that

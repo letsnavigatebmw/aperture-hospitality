@@ -138,7 +138,7 @@ export default function Home() {
                 Aperture is my advisory practice. Alongside my role as Founder &amp; CEO of{' '}
                 <a href="https://www.allhotels.com" target="_blank" rel="noopener">AllHotels</a>, I advise a select group of
                 hospitality, travel and consumer brands on the decisions that shape growth, drawing on two decades as a
-                COO, CCO and GM. It’s also the home of The Aperture Papers, my writing on AI and business transformation.
+                COO, CCO and GM. It’s also the home of The Aperture Papers, my thought leadership on AI and business transformation.
               </p>
               <div className="hero__cta">
                 <Link className="btn" href="/contact">Start a conversation</Link>
