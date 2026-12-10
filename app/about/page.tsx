@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/about' },
 }
 
-const ONE_PAGER = 'https://drive.google.com/file/d/1RMcKkrtofs9svrR5cX5f_Hx7SpGpLboY/view?usp=sharing'
+const ONE_PAGER = 'https://drive.google.com/file/d/1StCd-I04u9rf8ar_LtB5leqYWa5We7Nd/view?usp=sharing'
 const BIO = 'https://www.brandonmweaver.com/Brandon_M_Weaver_Executive_Bio.pdf'
 
 const education = [
