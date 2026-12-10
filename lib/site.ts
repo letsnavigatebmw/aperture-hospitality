@@ -6,9 +6,9 @@ export const site = {
   linkedin: 'https://www.linkedin.com/company/aperture-hospitality/',
   substack: 'https://expandyouraperture.substack.com/',
   personal: 'https://www.brandonmweaver.com',
-  title: 'Aperture Hospitality | Fractional Executive Leadership',
+  title: 'Aperture Hospitality | Advisory for Hospitality, Travel & Consumer Brands',
   description:
-    'Fractional Chief Commercial and Marketing Officer for hospitality, travel and consumer brands. Executive leadership, without the full-time hire.',
+    'The advisory practice of Brandon M. Weaver, Founder & CEO of AllHotels. Diagnostics and strategic advisory for hospitality, travel and consumer brands, and the home of The Aperture Papers.',
 }
 
 export const engagements = [
@@ -25,16 +25,10 @@ export const engagements = [
     body: 'Why the brand isn’t connecting: positioning, audience and message, tested against what customers actually do, with a 90-day marketing plan.',
   },
   {
-    id: 'fractional',
-    title: 'Fractional CCO / CMO',
-    format: '1 to 3 days a week · Monthly retainer',
-    body: 'Hands-on leadership of sales or marketing: the team, GTM execution, partner deals and board-level reporting.',
-  },
-  {
-    id: 'sprint',
-    title: 'Revenue Sprint',
-    format: '8 to 12 weeks · Project fee',
-    body: 'One focused outcome: a pricing reset, channel or product launch, partnership program or turnaround plan.',
+    id: 'advisory',
+    title: 'Strategic Advisory',
+    format: 'Monthly or quarterly · Advisory retainer',
+    body: 'A senior sounding board for CEOs, founders and boards on strategy, go-to-market and commercial decisions, without day-to-day management.',
   },
 ] as const
 

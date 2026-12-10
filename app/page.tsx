@@ -15,8 +15,8 @@ const who = [
 
 const services = [
   { t: 'Commercial Strategy & GTM', d: 'Positioning, segmentation, channel and distribution strategy, pricing architecture, launch plans.' },
-  { t: 'Brand & Marketing Leadership', d: 'Positioning, brand building, demand generation, agency management and the marketing team, measured against revenue.' },
-  { t: 'Revenue & Performance Turnarounds', d: 'Commercial diagnostics, market share and RevPAR gaps, unit economics, P&L and operating cadences.' },
+  { t: 'Brand & Marketing Strategy', d: 'Positioning, brand building, demand generation and agency strategy, measured against revenue.' },
+  { t: 'Revenue & Performance Diagnostics', d: 'Market share and RevPAR gaps, unit economics, P&L and operating cadences.' },
   { t: 'Partnerships & Distribution', d: 'Co-branded and brand-funded programs, retail and trade activation, strategic alliances.' },
   { t: 'Models & Investor Readiness', d: 'Business cases, valuations, scenario models, fundraising and board materials, AI-enabled analytics.' },
 ]
@@ -109,10 +109,10 @@ const features = [
 
 // Entry paths shown under the hero. Each preselects the matching option on the contact form.
 const paths = [
-  { lead: 'I need a senior leader', em: 'running marketing.', d: 'A fractional CMO: brand, demand and the marketing team, owned and measured against revenue.', meta: 'Fractional CMO · Retainer', href: '/contact?engagement=cmo' },
-  { lead: 'I need a senior leader', em: 'running sales.', d: 'A fractional CCO: sales, channels, partnerships and pipeline, with board-level reporting.', meta: 'Fractional CCO · Retainer', href: '/contact?engagement=cco' },
   { lead: 'I need to understand why', em: 'my business stopped growing.', d: 'A Commercial Diagnostic: where growth is stuck, the three priorities that matter and a 90-day plan.', meta: '4–6 weeks · Fixed fee', href: '/contact?engagement=diagnostic' },
   { lead: 'I need to understand why my brand', em: 'isn’t connecting with consumers.', d: 'A Brand & Marketing Diagnostic: positioning, audience and message, tested against what customers actually do.', meta: '4–6 weeks · Fixed fee', href: '/contact?engagement=brand' },
+  { lead: 'I want a senior', em: 'sounding board for big decisions.', d: 'Strategic Advisory: an experienced operator on call for strategy, go-to-market and commercial calls.', meta: 'Monthly or quarterly', href: '/contact?engagement=advisory' },
+  { lead: 'I want to see', em: 'how Brandon thinks.', d: 'The Aperture Papers: essays on AI, organizational intelligence and business transformation.', meta: 'Read the Papers', href: '/papers' },
   { lead: 'I’m not sure yet.', em: 'Help me figure it out.', d: 'Tell us where things stand and we’ll recommend the right place to start.', meta: 'Start a conversation', href: '/contact?engagement=unsure' },
 ]
 
@@ -130,15 +130,15 @@ export default function Home() {
         <section className="hero">
           <div className="container hero__grid hero__grid--brand">
             <div className="hero__copy">
-              <p className="label label--accent">Fractional Sales &amp; Marketing Leadership · Hospitality, Travel &amp; Consumer Brands</p>
+              <p className="label label--accent">Advisory · Hospitality, Travel &amp; Consumer Brands</p>
               <h1 className="display hero__h1">
-                <span className="hero__keep">Executive Leadership,</span> <br className="hero__br" /><em>Without</em> the <span style={{ whiteSpace: 'nowrap' }}>Full-Time Hire.</span>
+                <span className="hero__keep">An Operator’s Perspective,</span> <br className="hero__br" /><em>When</em> It <span style={{ whiteSpace: 'nowrap' }}>Matters Most.</span>
               </h1>
               <p className="hero__sub">
-                Aperture works with CEOs, founders and boards as a fractional Chief Commercial or Marketing Officer,
-                bringing the operating experience of a former COO, CCO and GM to growth, go-to-market and turnaround
-                challenges. We don’t hand over a deck and leave. I build the plan, lead the team through it and measure
-                the result.
+                Aperture is my advisory practice. Alongside my role as Founder &amp; CEO of{' '}
+                <a href="https://www.allhotels.com" target="_blank" rel="noopener">AllHotels</a>, I advise a select group of
+                hospitality, travel and consumer brands on the decisions that shape growth, drawing on two decades as a
+                COO, CCO and GM. It’s also the home of The Aperture Papers, my writing on AI and business transformation.
               </p>
               <div className="hero__cta">
                 <Link className="btn" href="/contact">Start a conversation</Link>

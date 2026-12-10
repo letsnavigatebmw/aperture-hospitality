@@ -7,7 +7,7 @@ import DirectLinks from '@/components/DirectLinks'
 
 export const metadata: Metadata = {
   title: 'Contact',
-  description: 'Tell us where growth is stuck. I read every message personally and reply within one business day.',
+  description: 'Tell me where things stand. I read every message personally and reply within a few business days.',
   alternates: { canonical: '/contact' },
 }
 

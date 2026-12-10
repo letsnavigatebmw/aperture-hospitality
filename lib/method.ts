@@ -44,6 +44,5 @@ export const method = [
 
 export const methodFit = [
   { e: 'Commercial or Brand & Marketing Diagnostic', s: 'Step 01', d: 'A fixed-fee read on the real problem, the priorities and a 90-day plan.' },
-  { e: 'Fractional CCO / CMO', s: 'Steps 02 to 05', d: 'Senior leadership that builds the plans and runs the rhythm with your team.' },
-  { e: 'Revenue Sprint', s: 'One step, one outcome', d: 'A focused push on a single step: a pricing reset, a launch or a turnaround plan.' },
+  { e: 'Strategic Advisory', s: 'Steps 02 to 05', d: 'Senior guidance while your team builds the plans and runs the rhythm.' },
 ] as const

@@ -5,15 +5,14 @@ import { site } from '@/lib/site'
 
 // Each option asks its own question, so the message field matches the path the visitor chose.
 const options = [
-  { id: 'cmo', label: 'Fractional CMO (marketing)', q: 'What does marketing need to deliver over the next 12 months?', ph: 'Where the brand and demand stand today, the team you have and what isn’t working.' },
-  { id: 'cco', label: 'Fractional CCO (sales)', q: 'What does sales need to deliver over the next 12 months?', ph: 'Your targets, channels and team today, and where deals are stalling.' },
   { id: 'diagnostic', label: 'Commercial Diagnostic', q: 'Where has growth stalled?', ph: 'What changed, when it started and what you’ve tried so far.' },
   { id: 'brand', label: 'Brand & Marketing Diagnostic', q: 'Where is the brand not connecting with consumers?', ph: 'Who you’re trying to reach, what you’re hearing from them and what you’ve tried.' },
-  { id: 'sprint', label: 'Revenue Sprint', q: 'What’s the one outcome you need, and by when?', ph: 'A pricing reset, a launch, a partnership program or a turnaround plan.' },
+  { id: 'advisory', label: 'Strategic Advisory', q: 'What decision or challenge would you want a sounding board on?', ph: 'Where the business is today, the decision in front of you and what’s at stake.' },
   { id: 'unsure', label: 'Not sure yet', q: 'Tell us where things stand.', ph: 'Your business, what you’re trying to achieve and what’s getting in the way.' },
 ] as const
 const fallback = { q: 'What would you like help with?', ph: 'A few lines on your business and what you’re trying to achieve.' }
-const alias: Record<string, string> = { fractional: 'cmo' }
+// Retired fractional and sprint links land on Strategic Advisory.
+const alias: Record<string, string> = { fractional: 'advisory', cmo: 'advisory', cco: 'advisory', sprint: 'advisory' }
 
 /** Simplified contact form: six fields, posts to /api/contact (Resend). */
 export default function IntakeForm({ preselect }: { preselect?: string }) {
@@ -23,7 +22,7 @@ export default function IntakeForm({ preselect }: { preselect?: string }) {
   const current = options.find((o) => o.label === choice) ?? fallback
 
   useEffect(() => {
-    // /contact?engagement=cmo|cco|diagnostic|brand|sprint|unsure preselects the dropdown
+    // /contact?engagement=diagnostic|brand|advisory|unsure preselects the dropdown
     const raw = preselect ?? new URLSearchParams(window.location.search).get('engagement') ?? ''
     const match = options.find((o) => o.id === (alias[raw] ?? raw))
     if (match) setChoice(match.label)

@@ -7,11 +7,11 @@ import { site } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Brandon M. Weaver, Founder & CEO of Aperture Hospitality. Two decades across spirits, luxury hospitality, travel and real estate technology.',
+    'Brandon M. Weaver, Founder of Aperture Hospitality and Founder & CEO of AllHotels. Two decades across spirits, luxury hospitality, travel and real estate technology.',
   alternates: { canonical: '/about' },
 }
 
-const BIO = 'https://drive.google.com/file/d/1C4ksHla5bttjS9S_on_dwylaBkkfqSLp/view?usp=drive_link'
+const BIO = 'https://www.brandonmweaver.com/Brandon_M_Weaver_Executive_Bio.pdf'
 
 const education = [
   { school: 'Kellogg School of Management', degree: 'MBA, Northwestern University' },
@@ -30,7 +30,7 @@ export default function About() {
               <img src="/brandon-about.webp" srcSet="/brandon-about-480.webp 480w, /brandon-about.webp 804w" sizes="(min-width: 900px) 480px, 90vw" alt="Brandon M. Weaver" width={804} height={936} fetchPriority="high" />
             </figure>
             <div>
-              <p className="label label--accent" style={{ letterSpacing: '.16em', margin: '0 0 1.5rem' }}>Founder &amp; CEO</p>
+              <p className="label label--accent" style={{ letterSpacing: '.16em', margin: '0 0 1.5rem' }}>Founder, Aperture Hospitality · Founder &amp; CEO, AllHotels</p>
               <h1 className="display" style={{ fontSize: 'clamp(2.5rem,5vw,4.25rem)' }}>Brandon M. Weaver</h1>
               <p className="lede" style={{ margin: '1.25rem 0 2rem' }}>Many Rooms, One Frequency</p>
               <div className="about-copy">
@@ -93,6 +93,12 @@ export default function About() {
                 That instinct brought me to real estate technology. Navigate wasn’t a pivot. It was the logical conclusion
                 of watching an industry resist modernization until someone forces the issue. Same pattern. Different
                 stage.
+              </p>
+              <p>
+                Today I’m Founder &amp; CEO of <strong>AllHotels</strong>, an online hotel booking platform that brings
+                hotels from around the world into one place: all the hotels, none of the hassle. It draws on everything
+                I learned in hotel distribution, property operations and luxury travel. Aperture remains my advisory
+                practice and the home of my writing.
               </p>
               <blockquote className="pov__quote">
                 Success moves at the speed of connectivity. In a world increasingly mediated by algorithms, that

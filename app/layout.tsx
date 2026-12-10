@@ -40,7 +40,8 @@ const jsonLd = {
   founder: {
     '@type': 'Person',
     name: 'Brandon M. Weaver',
-    jobTitle: 'Founder & Principal',
+    jobTitle: 'Founder',
+    worksFor: { '@type': 'Organization', name: 'AllHotels', url: 'https://www.allhotels.com' },
     url: site.personal,
     sameAs: [site.personal, 'https://www.linkedin.com/in/brandonmweaver'],
   },
