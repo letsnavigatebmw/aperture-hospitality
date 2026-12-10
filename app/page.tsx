@@ -135,9 +135,7 @@ export default function Home() {
                 <span className="hero__keep">An Operator’s Perspective,</span> <br className="hero__br" /><em>When</em> It <span style={{ whiteSpace: 'nowrap' }}>Matters Most.</span>
               </h1>
               <p className="hero__sub">
-                Aperture is my advisory practice. Alongside my role as Founder &amp; CEO of{' '}
-                <a href="https://www.allhotels.com" target="_blank" rel="noopener">AllHotels</a>, I advise a select group of
-                hospitality, travel and consumer brands on the decisions that shape growth, drawing on two decades as a
+                Aperture is my advisory practice. I advise hospitality-focused brands on the decisions that shape growth, drawing on two decades as a
                 COO, CCO and GM. It’s also the home of The Aperture Papers, my thought leadership on AI and business transformation.
               </p>
               <div className="hero__cta">
